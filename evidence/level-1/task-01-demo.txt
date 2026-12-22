@@ -1,0 +1,248 @@
+============================================================
+              COGNIFYZ TEXT-BASED GAME ARCADE
+          Level 1 - Task 1 | Guessing Game & Quiz
+============================================================
+
+--- MAIN MENU ---
+  1. Play Number Guessing Game
+  2. Play Programming Quiz (12 questions)
+  3. View Game Rules
+  4. View Session Stats & Best Scores
+  5. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-5): [ERROR] Invalid choice. Please enter a number from 0 to 5.
+
+--- MAIN MENU ---
+  1. Play Number Guessing Game
+  2. Play Programming Quiz (12 questions)
+  3. View Game Rules
+  4. View Session Stats & Best Scores
+  5. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-5): 
+--- GAME RULES ---
+Number Guessing Game:
+  - Pick Easy (1-50, 10 tries), Medium (1-100, 7 tries), or Hard (1-500, 9 tries).
+  - You get higher/lower hints after every valid wrong guess.
+  - Score = (base + remainingAttempts * 25) * difficultyMultiplier.
+Programming Quiz:
+  - 12 original Java, OOP, DSA, HTTP, and Git questions in shuffled order.
+  - Answer using A-D or 1-4. Full answer review with explanations at the end.
+
+--- MAIN MENU ---
+  1. Play Number Guessing Game
+  2. Play Programming Quiz (12 questions)
+  3. View Game Rules
+  4. View Session Stats & Best Scores
+  5. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-5): 
+--- SELECT DIFFICULTY ---
+  1. Easy   (1-50,  10 attempts, 1.0x score)
+  2. Medium (1-100,  7 attempts, 1.5x score)
+  3. Hard   (1-500,  9 attempts, 2.0x score)
+  0. Back to Main Menu
+Difficulty (0-3): [ERROR] Please enter 1, 2, 3, or 0 to return.
+
+--- SELECT DIFFICULTY ---
+  1. Easy   (1-50,  10 attempts, 1.0x score)
+  2. Medium (1-100,  7 attempts, 1.5x score)
+  3. Hard   (1-500,  9 attempts, 2.0x score)
+  0. Back to Main Menu
+Difficulty (0-3): 
+Number Guessing Game - Easy (1 to 50, 10 attempts)
+Guess the secret integer. Out-of-range or invalid inputs do not cost an attempt.
+Attempt 1/10 - Enter your guess (1-50): [ERROR] 'oops' is not a valid whole number. Please try again.
+Attempt 1/10 - Enter your guess (1-50): [ERROR] Please enter a whole number (blank input is not allowed).
+Attempt 1/10 - Enter your guess (1-50): [!] Please stay between 1 and 50. Attempt not counted.
+Attempt 1/10 - Enter your guess (1-50): Too high! Try a lower number. (9 attempts remaining)
+Attempt 2/10 - Enter your guess (1-50): Too high! Try a lower number. (8 attempts remaining)
+Attempt 3/10 - Enter your guess (1-50): Too high! Try a lower number. (7 attempts remaining)
+Attempt 4/10 - Enter your guess (1-50): Too high! Try a lower number. (6 attempts remaining)
+Attempt 5/10 - Enter your guess (1-50): Too high! Try a lower number. (5 attempts remaining)
+Attempt 6/10 - Enter your guess (1-50): Too high! Try a lower number. (4 attempts remaining)
+Attempt 7/10 - Enter your guess (1-50): Too low! Try a higher number. (3 attempts remaining)
+Attempt 8/10 - Enter your guess (1-50): Too low! Try a higher number. (2 attempts remaining)
+Attempt 9/10 - Enter your guess (1-50): Too high! Try a lower number. (1 attempts remaining)
+Attempt 10/10 - Enter your guess (1-50): [ERROR] Out of attempts! The secret number was 6. Better luck next round.
+Play another round of Number Guessing? (y/n): [ERROR] Please answer 'y' or 'n'.
+Play another round of Number Guessing? (y/n): [ERROR] Please answer 'y' or 'n'.
+Play another round of Number Guessing? (y/n): [ERROR] Please answer 'y' or 'n'.
+Play another round of Number Guessing? (y/n): 
+--- MAIN MENU ---
+  1. Play Number Guessing Game
+  2. Play Programming Quiz (12 questions)
+  3. View Game Rules
+  4. View Session Stats & Best Scores
+  5. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-5): 
+Programming Quiz (12 shuffled questions, 10 pts each)
+
+Q1/12: When comparing two Java String objects for identical characters, which approach is correct?
+  A) Using == operator
+  B) Using .equals()
+  C) Using .hashCode() alone
+  D) Using != operator
+Your answer (A-D or 1-4): [ERROR] Invalid option. Enter a letter A-D or a number 1-4.
+Your answer (A-D or 1-4): [ERROR] Incorrect. Correct answer: B) Using .equals()
+
+Q2/12: In Java, which keyword prevents a class from being subclassed?
+  A) static
+  B) abstract
+  C) final
+  D) private
+Your answer (A-D or 1-4): [ERROR] Incorrect. Correct answer: C) final
+
+Q3/12: Which exception is thrown when dividing an int by zero in Java?
+  A) NullPointerException
+  B) ArithmeticException
+  C) NumberFormatException
+  D) IllegalStateException
+Your answer (A-D or 1-4): [ERROR] Incorrect. Correct answer: B) ArithmeticException
+
+Q4/12: Which Java statement automatically closes resources that implement AutoCloseable?
+  A) synchronized block
+  B) try-with-resources
+  C) switch expression
+  D) static initializer
+Your answer (A-D or 1-4): [ERROR] Incorrect. Correct answer: B) try-with-resources
+
+Q5/12: In Java, how are String objects characterized?
+  A) Mutable byte arrays
+  B) Immutable character sequences
+  C) Primitive value types
+  D) Thread-unsafe builders
+Your answer (A-D or 1-4): [ERROR] Incorrect. Correct answer: B) Immutable character sequences
+
+Q6/12: Which Java collection guarantees unique elements without preserving insertion order by default?
+  A) ArrayList
+  B) HashSet
+  C) LinkedList
+  D) ArrayDeque
+Your answer (A-D or 1-4): [OK] Correct!
+
+Q7/12: Which data structure follows the First-In, First-Out (FIFO) principle?
+  A) Stack
+  B) Queue
+  C) Binary Heap
+  D) Tree
+Your answer (A-D or 1-4): [ERROR] Incorrect. Correct answer: B) Queue
+
+Q8/12: What is the primary purpose of encapsulation in Object-Oriented Programming?
+  A) Running code in parallel threads
+  B) Hiding internal state and exposing controlled operations
+  C) Duplicating superclass logic across subclasses
+  D) Avoiding all method calls
+Your answer (A-D or 1-4): [ERROR] Incorrect. Correct answer: B) Hiding internal state and exposing controlled operations
+
+Q9/12: What does the HTTP status code 404 signify?
+  A) Server crashed unexpectedly
+  B) Authentication required
+  C) Resource not found
+  D) Request redirected permanently
+Your answer (A-D or 1-4): [ERROR] Incorrect. Correct answer: C) Resource not found
+
+Q10/12: Which Git command creates a new branch and switches to it in modern Git?
+  A) git switch -c feature
+  B) git clone feature
+  C) git init feature
+  D) git reset --hard feature
+Your answer (A-D or 1-4): [ERROR] Incorrect. Correct answer: A) git switch -c feature
+
+Q11/12: In Java, which method must be implemented to define a class's natural ordering?
+  A) equals(Object)
+  B) hashCode()
+  C) compareTo(T)
+  D) toString()
+Your answer (A-D or 1-4): [OK] Correct!
+
+Q12/12: What is the time complexity of binary search on a sorted array of n elements?
+  A) O(1)
+  B) O(log n)
+  C) O(n)
+  D) O(n log n)
+Your answer (A-D or 1-4): [ERROR] Incorrect. Correct answer: B) O(log n)
+
+--- QUIZ RESULT & ANSWER REVIEW ---
+Score: 20 / 120 (2/12 correct, 16.7%)
+Rating: Keep practicing - check the explanations below
+Best quiz score this session: 20
+
+1. [MISS] When comparing two Java String objects for identical characters, which approach is correct?
+   Your answer: Using == operator
+   Correct:     Using .equals()
+   Note:        == compares object references, whereas .equals() compares string content.
+2. [MISS] In Java, which keyword prevents a class from being subclassed?
+   Your answer: abstract
+   Correct:     final
+   Note:        Declaring a class final prevents inheritance.
+3. [MISS] Which exception is thrown when dividing an int by zero in Java?
+   Your answer: NumberFormatException
+   Correct:     ArithmeticException
+   Note:        Integer division by zero throws ArithmeticException, unlike floating-point division which yields Infinity or NaN.
+4. [MISS] Which Java statement automatically closes resources that implement AutoCloseable?
+   Your answer: static initializer
+   Correct:     try-with-resources
+   Note:        try-with-resources guarantees close() is called even when an exception occurs.
+5. [MISS] In Java, how are String objects characterized?
+   Your answer: Mutable byte arrays
+   Correct:     Immutable character sequences
+   Note:        Java String instances cannot be modified after creation; operations return new Strings.
+6. [PASS] Which Java collection guarantees unique elements without preserving insertion order by default?
+   Your answer: HashSet
+   Note:        HashSet uses hashing to enforce uniqueness and makes no ordering guarantee.
+7. [MISS] Which data structure follows the First-In, First-Out (FIFO) principle?
+   Your answer: Binary Heap
+   Correct:     Queue
+   Note:        In a queue, the element inserted earliest is removed first.
+8. [MISS] What is the primary purpose of encapsulation in Object-Oriented Programming?
+   Your answer: Avoiding all method calls
+   Correct:     Hiding internal state and exposing controlled operations
+   Note:        Encapsulation protects invariants by keeping fields private behind validated methods.
+9. [MISS] What does the HTTP status code 404 signify?
+   Your answer: Server crashed unexpectedly
+   Correct:     Resource not found
+   Note:        404 Not Found means the server could not locate the requested resource.
+10. [MISS] Which Git command creates a new branch and switches to it in modern Git?
+   Your answer: git clone feature
+   Correct:     git switch -c feature
+   Note:        git switch -c <branch> creates the branch and moves HEAD onto it.
+11. [PASS] In Java, which method must be implemented to define a class's natural ordering?
+   Your answer: compareTo(T)
+   Note:        Implementing Comparable<T> requires compareTo(T) to specify natural order.
+12. [MISS] What is the time complexity of binary search on a sorted array of n elements?
+   Your answer: O(n log n)
+   Correct:     O(log n)
+   Note:        Binary search halves the remaining search interval on every comparison.
+Retake the quiz with freshly shuffled questions? (y/n): 
+--- MAIN MENU ---
+  1. Play Number Guessing Game
+  2. Play Programming Quiz (12 questions)
+  3. View Game Rules
+  4. View Session Stats & Best Scores
+  5. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-5): 
+--- SESSION STATS ---
+  Guessing Games Played: 1
+  Guessing Games Won:    0
+  Best Guessing Score:   0
+  Quizzes Played:        1
+  Best Quiz Score:       20 / 120
+
+--- MAIN MENU ---
+  1. Play Number Guessing Game
+  2. Play Programming Quiz (12 questions)
+  3. View Game Rules
+  4. View Session Stats & Best Scores
+  5. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-5): [OK] Thanks for playing! Final session summary:
+
+--- SESSION STATS ---
+  Guessing Games Played: 1
+  Guessing Games Won:    0
+  Best Guessing Score:   0
+  Quizzes Played:        1
+  Best Quiz Score:       20 / 120

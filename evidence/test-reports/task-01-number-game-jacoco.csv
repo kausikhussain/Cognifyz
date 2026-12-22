@@ -1,0 +1,11 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+Task 01 - Number Guessing Game (Level 1),com.cognifyz.lab.task01,GameConsole,477,436,55,30,103,109,42,22,5,10
+Task 01 - Number Guessing Game (Level 1),com.cognifyz.lab.task01,QuizSession,15,160,3,17,5,35,5,17,2,10
+Task 01 - Number Guessing Game (Level 1),com.cognifyz.lab.task01,SessionStats,14,40,2,4,4,12,2,9,1,7
+Task 01 - Number Guessing Game (Level 1),com.cognifyz.lab.task01,GuessFeedback,0,21,0,0,0,1,0,1,0,1
+Task 01 - Number Guessing Game (Level 1),com.cognifyz.lab.task01,QuizAnswerResult,8,12,0,0,1,1,1,1,1,1
+Task 01 - Number Guessing Game (Level 1),com.cognifyz.lab.task01,GuessingGame,6,189,1,15,2,38,3,16,2,9
+Task 01 - Number Guessing Game (Level 1),com.cognifyz.lab.task01,GuessOutcome,0,39,0,0,0,7,0,1,0,1
+Task 01 - Number Guessing Game (Level 1),com.cognifyz.lab.task01,QuizQuestion,17,40,3,3,3,8,4,1,1,1
+Task 01 - Number Guessing Game (Level 1),com.cognifyz.lab.task01,QuizQuestionBank,0,172,0,0,0,13,0,1,0,1
+Task 01 - Number Guessing Game (Level 1),com.cognifyz.lab.task01,Difficulty,0,80,0,0,0,18,0,8,0,8

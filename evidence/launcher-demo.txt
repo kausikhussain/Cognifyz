@@ -1,0 +1,109 @@
+==================================================================
+                    COGNIFYZ DEVELOPER LAB
+       Software Development Internship Portfolio (Java 17)
+==================================================================
+
+Level 1 - Beginner:
+  1. Task 01 - Number Guessing Game (+ bonus Programming Quiz)
+  2. Task 02 - Interactive Number Pattern Generator (7 patterns)
+Level 2 - Intermediate:
+  3. Task 03 - In-Memory CRUD Task Manager (ArrayList)
+  4. Task 04 - Temperature Converter (BigDecimal, C <-> F)
+Level 3 - Advanced:
+  5. Task 05 - Persistent Task Manager (Jackson JSON)
+  6. Task 06 - Interactive Web Scraper (Jsoup + SSRF Guard)
+  0. Exit
+Tip: Every module also runs standalone via java -jar modules/<task>/target/*.jar
+Select a task to launch (0-6): 
+============================================================
+               COGNIFYZ TEMPERATURE CONVERTER
+          Level 2 - Task 04 | BigDecimal Precision
+============================================================
+Precision policy: DECIMAL64 internal math, HALF_UP rounding to 2 decimal places.
+
+--- CONVERTER MENU ---
+  1. Convert Celsius (°C) to Fahrenheit (°F)
+  2. Convert Fahrenheit (°F) to Celsius (°C)
+  3. View session history (0 conversion(s))
+  4. Clear session history
+  5. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-5): Enter temperature in °C (min -273.15 °C): [OK] 37.00 °C = 98.60 °F
+Convert another Celsius to Fahrenheit value? (y/n): 
+--- CONVERTER MENU ---
+  1. Convert Celsius (°C) to Fahrenheit (°F)
+  2. Convert Fahrenheit (°F) to Celsius (°C)
+  3. View session history (1 conversion(s))
+  4. Clear session history
+  5. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-5): [OK] Exiting Temperature Converter. Goodbye!
+
+Level 1 - Beginner:
+  1. Task 01 - Number Guessing Game (+ bonus Programming Quiz)
+  2. Task 02 - Interactive Number Pattern Generator (7 patterns)
+Level 2 - Intermediate:
+  3. Task 03 - In-Memory CRUD Task Manager (ArrayList)
+  4. Task 04 - Temperature Converter (BigDecimal, C <-> F)
+Level 3 - Advanced:
+  5. Task 05 - Persistent Task Manager (Jackson JSON)
+  6. Task 06 - Interactive Web Scraper (Jsoup + SSRF Guard)
+  0. Exit
+Tip: Every module also runs standalone via java -jar modules/<task>/target/*.jar
+Select a task to launch (0-6): 
+==================================================================
+                 COGNIFYZ PERSISTENT TASK MANAGER
+           Level 3 - Task 05 | Jackson JSON Persistence
+==================================================================
+Storage file: e:\Cognifyz\evidence\level-3\demo-tasks.json
+[OK] Loaded 3 task(s) from JSON storage.
+
+--- TASK MENU (3 tasks | sort: ID (ascending)) ---
+  1. Create a new task
+  2. List all tasks (table view)
+  3. View task details by ID
+  4. Update an existing task
+  5. Delete a task
+  6. Search tasks by title
+  7. Filter tasks by status
+  8. Change sort order
+  9. Show JSON storage info
+ 10. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-10): 
+--- ALL TASKS (3) ---
++----+----------------------------+----------+-------------+------------+------------------+
+| ID | Title                      | Priority | Status      | Due Date   | Updated          |
++----+----------------------------+----------+-------------+------------+------------------+
+| 1  | Ship JSON Store            | High     | Completed   | 2026-12-27 | 2026-12-21 22:36 |
+| 2  | Draft LinkedIn Post        | Medium   | Pending     | 2026-12-30 | 2026-12-21 22:36 |
+| 4  | Post-Restart Task          | Medium   | Pending     | 2026-12-31 | 2026-12-21 22:36 |
++----+----------------------------+----------+-------------+------------+------------------+
+
+--- TASK MENU (3 tasks | sort: ID (ascending)) ---
+  1. Create a new task
+  2. List all tasks (table view)
+  3. View task details by ID
+  4. Update an existing task
+  5. Delete a task
+  6. Search tasks by title
+  7. Filter tasks by status
+  8. Change sort order
+  9. Show JSON storage info
+ 10. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-10): [OK] Exiting COGNIFYZ PERSISTENT TASK MANAGER. Goodbye!
+
+Level 1 - Beginner:
+  1. Task 01 - Number Guessing Game (+ bonus Programming Quiz)
+  2. Task 02 - Interactive Number Pattern Generator (7 patterns)
+Level 2 - Intermediate:
+  3. Task 03 - In-Memory CRUD Task Manager (ArrayList)
+  4. Task 04 - Temperature Converter (BigDecimal, C <-> F)
+Level 3 - Advanced:
+  5. Task 05 - Persistent Task Manager (Jackson JSON)
+  6. Task 06 - Interactive Web Scraper (Jsoup + SSRF Guard)
+  0. Exit
+Tip: Every module also runs standalone via java -jar modules/<task>/target/*.jar
+Select a task to launch (0-6): 
+[OK] Exiting Cognifyz Developer Lab. Goodbye!

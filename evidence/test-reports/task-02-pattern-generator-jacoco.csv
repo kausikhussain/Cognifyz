@@ -1,0 +1,4 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+Task 02 - Interactive Number Pattern Generator (Level 1),com.cognifyz.lab.task02,PatternType,3,136,0,4,1,23,1,9,1,7
+Task 02 - Interactive Number Pattern Generator (Level 1),com.cognifyz.lab.task02,PatternConsole,38,269,8,26,6,66,6,17,0,6
+Task 02 - Interactive Number Pattern Generator (Level 1),com.cognifyz.lab.task02,PatternGenerator,0,595,1,72,0,122,1,53,0,15

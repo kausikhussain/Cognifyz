@@ -1,0 +1,263 @@
+==================================================================
+                COGNIFYZ TASK MANAGER (IN-MEMORY)
+             Level 2 - Task 03 | ArrayList Repository
+==================================================================
+Note: Tasks live in memory for this session only. Use Task 05 for JSON persistence.
+
+--- TASK MENU (0 tasks | sort: ID (ascending)) ---
+  1. Create a new task
+  2. List all tasks (table view)
+  3. View task details by ID
+  4. Update an existing task
+  5. Delete a task
+  6. Search tasks by title
+  7. Filter tasks by status
+  8. Change sort order
+  9. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-9): [ERROR] Invalid choice. Enter a number from 0 to 9.
+
+--- TASK MENU (0 tasks | sort: ID (ascending)) ---
+  1. Create a new task
+  2. List all tasks (table view)
+  3. View task details by ID
+  4. Update an existing task
+  5. Delete a task
+  6. Search tasks by title
+  7. Filter tasks by status
+  8. Change sort order
+  9. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-9): 
+--- ALL TASKS (0) ---
+  (No tasks found.)
+
+--- TASK MENU (0 tasks | sort: ID (ascending)) ---
+  1. Create a new task
+  2. List all tasks (table view)
+  3. View task details by ID
+  4. Update an existing task
+  5. Delete a task
+  6. Search tasks by title
+  7. Filter tasks by status
+  8. Change sort order
+  9. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-9): 
+--- CREATE TASK ---
+Title (required): [ERROR] This field cannot be blank.
+Title (required): Description (optional, Enter to skip): Priority (1=Low, 2=Medium, 3=High) [default: Medium]: [ERROR] Invalid priority. Use 1/Low, 2/Medium, or 3/High.
+Priority (1=Low, 2=Medium, 3=High) [default: Medium]: Due date (YYYY-MM-DD, optional, Enter to skip): [ERROR] Invalid date '2026-02-30'. Use strict YYYY-MM-DD format.
+Due date (YYYY-MM-DD, optional, Enter to skip): [OK] Created task #1: Build Task Core
+
+--- TASK MENU (1 tasks | sort: ID (ascending)) ---
+  1. Create a new task
+  2. List all tasks (table view)
+  3. View task details by ID
+  4. Update an existing task
+  5. Delete a task
+  6. Search tasks by title
+  7. Filter tasks by status
+  8. Change sort order
+  9. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-9): 
+--- CREATE TASK ---
+Title (required): Description (optional, Enter to skip): Priority (1=Low, 2=Medium, 3=High) [default: Medium]: Due date (YYYY-MM-DD, optional, Enter to skip): [OK] Created task #2: Prepare Docs
+
+--- TASK MENU (2 tasks | sort: ID (ascending)) ---
+  1. Create a new task
+  2. List all tasks (table view)
+  3. View task details by ID
+  4. Update an existing task
+  5. Delete a task
+  6. Search tasks by title
+  7. Filter tasks by status
+  8. Change sort order
+  9. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-9): 
+--- ALL TASKS (2) ---
++----+----------------------------+----------+-------------+------------+------------------+
+| ID | Title                      | Priority | Status      | Due Date   | Updated          |
++----+----------------------------+----------+-------------+------------+------------------+
+| 1  | Build Task Core            | High     | Pending     | 2026-12-28 | 2026-12-21 22:36 |
+| 2  | Prepare Docs               | Medium   | Pending     | 2026-12-30 | 2026-12-21 22:36 |
++----+----------------------------+----------+-------------+------------+------------------+
+
+--- TASK MENU (2 tasks | sort: ID (ascending)) ---
+  1. Create a new task
+  2. List all tasks (table view)
+  3. View task details by ID
+  4. Update an existing task
+  5. Delete a task
+  6. Search tasks by title
+  7. Filter tasks by status
+  8. Change sort order
+  9. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-9): Enter task ID to view: 
+--- TASK DETAILS ---
+  ID:          1
+  Title:       Build Task Core
+  Description: Shared module
+  Priority:    High
+  Status:      Pending
+  Due Date:    2026-12-28
+  Created At:  2026-12-21 22:36
+  Updated At:  2026-12-21 22:36
+
+--- TASK MENU (2 tasks | sort: ID (ascending)) ---
+  1. Create a new task
+  2. List all tasks (table view)
+  3. View task details by ID
+  4. Update an existing task
+  5. Delete a task
+  6. Search tasks by title
+  7. Filter tasks by status
+  8. Change sort order
+  9. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-9): Enter task ID to update: --- UPDATE TASK #1 ---
+Press Enter to keep the current value. Type '-' to clear optional fields.
+New title [Build Task Core]: New description [Shared module]: New priority (1=Low, 2=Medium, 3=High) [High]: New status (1=Pending, 2=In Progress, 3=Completed) [Pending]: New due date (YYYY-MM-DD, '-' to clear) [2026-12-28]: [OK] Updated task #1
+
+--- TASK DETAILS ---
+  ID:          1
+  Title:       Build Task Core
+  Description: Shared module
+  Priority:    High
+  Status:      In Progress
+  Due Date:    2026-12-28
+  Created At:  2026-12-21 22:36
+  Updated At:  2026-12-21 22:36
+
+--- TASK MENU (2 tasks | sort: ID (ascending)) ---
+  1. Create a new task
+  2. List all tasks (table view)
+  3. View task details by ID
+  4. Update an existing task
+  5. Delete a task
+  6. Search tasks by title
+  7. Filter tasks by status
+  8. Change sort order
+  9. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-9): Enter title keyword to search: --- SEARCH RESULTS FOR 'Core' (1) ---
++----+----------------------------+----------+-------------+------------+------------------+
+| ID | Title                      | Priority | Status      | Due Date   | Updated          |
++----+----------------------------+----------+-------------+------------+------------------+
+| 1  | Build Task Core            | High     | In Progress | 2026-12-28 | 2026-12-21 22:36 |
++----+----------------------------+----------+-------------+------------+------------------+
+
+--- TASK MENU (2 tasks | sort: ID (ascending)) ---
+  1. Create a new task
+  2. List all tasks (table view)
+  3. View task details by ID
+  4. Update an existing task
+  5. Delete a task
+  6. Search tasks by title
+  7. Filter tasks by status
+  8. Change sort order
+  9. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-9): Filter by status: 1=Pending, 2=In Progress, 3=Completed
+Status: --- TASKS WITH STATUS 'In Progress' (1) ---
++----+----------------------------+----------+-------------+------------+------------------+
+| ID | Title                      | Priority | Status      | Due Date   | Updated          |
++----+----------------------------+----------+-------------+------------+------------------+
+| 1  | Build Task Core            | High     | In Progress | 2026-12-28 | 2026-12-21 22:36 |
++----+----------------------------+----------+-------------+------------+------------------+
+
+--- TASK MENU (2 tasks | sort: ID (ascending)) ---
+  1. Create a new task
+  2. List all tasks (table view)
+  3. View task details by ID
+  4. Update an existing task
+  5. Delete a task
+  6. Search tasks by title
+  7. Filter tasks by status
+  8. Change sort order
+  9. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-9): Sort options:
+  1. ID (ascending)
+  2. Created time (oldest first)
+  3. Last updated (newest first)
+  4. Due date (soonest first)
+  5. Priority (highest first)
+Select sort (1-5): [OK] Sort order set to: Priority (highest first)
+
+--- TASK MENU (2 tasks | sort: Priority (highest first)) ---
+  1. Create a new task
+  2. List all tasks (table view)
+  3. View task details by ID
+  4. Update an existing task
+  5. Delete a task
+  6. Search tasks by title
+  7. Filter tasks by status
+  8. Change sort order
+  9. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-9): Enter task ID to delete: Delete task #2 ('Prepare Docs')? (y/n): [!] Deletion cancelled.
+
+--- TASK MENU (2 tasks | sort: Priority (highest first)) ---
+  1. Create a new task
+  2. List all tasks (table view)
+  3. View task details by ID
+  4. Update an existing task
+  5. Delete a task
+  6. Search tasks by title
+  7. Filter tasks by status
+  8. Change sort order
+  9. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-9): Enter task ID to delete: Delete task #2 ('Prepare Docs')? (y/n): [OK] Deleted task #2 (ID will not be reused)
+
+--- TASK MENU (1 tasks | sort: Priority (highest first)) ---
+  1. Create a new task
+  2. List all tasks (table view)
+  3. View task details by ID
+  4. Update an existing task
+  5. Delete a task
+  6. Search tasks by title
+  7. Filter tasks by status
+  8. Change sort order
+  9. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-9): 
+--- CREATE TASK ---
+Title (required): Description (optional, Enter to skip): Priority (1=Low, 2=Medium, 3=High) [default: Medium]: Due date (YYYY-MM-DD, optional, Enter to skip): [OK] Created task #3: Post-Delete Task
+
+--- TASK MENU (2 tasks | sort: Priority (highest first)) ---
+  1. Create a new task
+  2. List all tasks (table view)
+  3. View task details by ID
+  4. Update an existing task
+  5. Delete a task
+  6. Search tasks by title
+  7. Filter tasks by status
+  8. Change sort order
+  9. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-9): 
+--- ALL TASKS (2) ---
++----+----------------------------+----------+-------------+------------+------------------+
+| ID | Title                      | Priority | Status      | Due Date   | Updated          |
++----+----------------------------+----------+-------------+------------+------------------+
+| 1  | Build Task Core            | High     | In Progress | 2026-12-28 | 2026-12-21 22:36 |
+| 3  | Post-Delete Task           | High     | Pending     | 2026-12-31 | 2026-12-21 22:36 |
++----+----------------------------+----------+-------------+------------+------------------+
+
+--- TASK MENU (2 tasks | sort: Priority (highest first)) ---
+  1. Create a new task
+  2. List all tasks (table view)
+  3. View task details by ID
+  4. Update an existing task
+  5. Delete a task
+  6. Search tasks by title
+  7. Filter tasks by status
+  8. Change sort order
+  9. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-9): [OK] Exiting COGNIFYZ TASK MANAGER (IN-MEMORY). Goodbye!

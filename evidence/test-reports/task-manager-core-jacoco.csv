@@ -1,0 +1,12 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+"Shared Core - Task Manager Domain, Repository & Service",com.cognifyz.lab.tasks.core.service,TaskService,26,250,12,29,5,61,12,25,0,15
+"Shared Core - Task Manager Domain, Repository & Service",com.cognifyz.lab.tasks.core.service,TaskUpdateRequest,0,35,0,0,0,2,0,2,0,2
+"Shared Core - Task Manager Domain, Repository & Service",com.cognifyz.lab.tasks.core.service,SortOption,0,49,0,0,0,10,0,3,0,3
+"Shared Core - Task Manager Domain, Repository & Service",com.cognifyz.lab.tasks.core.repository,InMemoryTaskRepository,13,131,3,9,3,23,4,11,1,8
+"Shared Core - Task Manager Domain, Repository & Service",com.cognifyz.lab.tasks.core.ui,TaskManagerConsole.Config,0,18,0,0,0,1,0,1,0,1
+"Shared Core - Task Manager Domain, Repository & Service",com.cognifyz.lab.tasks.core.ui,TaskManagerConsole.DueDatePatch,0,9,0,0,0,1,0,1,0,1
+"Shared Core - Task Manager Domain, Repository & Service",com.cognifyz.lab.tasks.core.ui,TaskManagerConsole,384,1064,80,88,99,242,71,46,2,26
+"Shared Core - Task Manager Domain, Repository & Service",com.cognifyz.lab.tasks.core.model,TaskValidationException,0,4,0,0,0,2,0,1,0,1
+"Shared Core - Task Manager Domain, Repository & Service",com.cognifyz.lab.tasks.core.model,Priority,6,64,4,4,3,14,4,6,0,5
+"Shared Core - Task Manager Domain, Repository & Service",com.cognifyz.lab.tasks.core.model,Task,29,147,5,9,3,39,6,18,1,16
+"Shared Core - Task Manager Domain, Repository & Service",com.cognifyz.lab.tasks.core.model,TaskStatus,7,62,5,3,4,12,5,4,0,4

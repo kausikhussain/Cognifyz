@@ -1,0 +1,5 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+Task 04 - Temperature Converter (Level 2),com.cognifyz.lab.task04,ConversionDirection,0,44,0,0,0,11,0,5,0,5
+Task 04 - Temperature Converter (Level 2),com.cognifyz.lab.task04,TemperatureConsole,70,379,16,27,15,91,14,22,1,11
+Task 04 - Temperature Converter (Level 2),com.cognifyz.lab.task04,ConversionRecord,0,15,0,0,0,1,0,1,0,1
+Task 04 - Temperature Converter (Level 2),com.cognifyz.lab.task04,TemperatureConverter,0,179,5,21,0,42,5,14,0,6

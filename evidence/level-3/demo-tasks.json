@@ -1,0 +1,32 @@
+{
+  "schemaVersion" : 1,
+  "nextId" : 5,
+  "tasks" : [ {
+    "id" : 1,
+    "title" : "Ship JSON Store",
+    "description" : "Use Jackson + atomic move",
+    "priority" : "HIGH",
+    "status" : "COMPLETED",
+    "dueDate" : "2026-12-27",
+    "createdAt" : "2026-12-21T22:36:15.0772556",
+    "updatedAt" : "2026-12-21T22:36:15.7051921"
+  }, {
+    "id" : 2,
+    "title" : "Draft LinkedIn Post",
+    "description" : "Tag @cognifyz-Technologies",
+    "priority" : "MEDIUM",
+    "status" : "PENDING",
+    "dueDate" : "2026-12-30",
+    "createdAt" : "2026-12-21T22:36:15.2097203",
+    "updatedAt" : "2026-12-21T22:36:15.2097203"
+  }, {
+    "id" : 4,
+    "title" : "Post-Restart Task",
+    "description" : "ID must be 4",
+    "priority" : "MEDIUM",
+    "status" : "PENDING",
+    "dueDate" : "2026-12-31",
+    "createdAt" : "2026-12-21T22:36:15.772136",
+    "updatedAt" : "2026-12-21T22:36:15.772136"
+  } ]
+}

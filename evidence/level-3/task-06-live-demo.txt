@@ -1,0 +1,289 @@
+==================================================================
+                 COGNIFYZ INTERACTIVE WEB SCRAPER
+          Level 3 - Task 6 | Responsible Jsoup Scraping
+==================================================================
+Output directory: e:\Cognifyz\evidence\level-3\scraper-exports
+Policy: Public pages only, checks robots.txt, polite delay, no auth/CAPTCHA bypass.
+
+--- SCRAPER MENU (active dataset: none) ---
+  1. Scrape Books preset (https://books.toscrape.com/)
+  2. Scrape Quotes preset (https://quotes.toscrape.com/)
+  3. Scrape custom public URL (title / headings / paragraphs / links / overview)
+  4. Scrape custom public URL with CSS selector
+  5. View current results table
+  6. Search current results by keyword
+  7. Sort current results by column
+  8. Export current results to CSV
+  9. Export current results to JSON
+ 10. View scraping session history (0)
+ 11. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-11): Pages to fetch from books.toscrape.com (1-10): Fetching 1 page(s) politely from https://books.toscrape.com/ ...
+
+--- SCRAPE RESULTS ---
+Source URL:      https://books.toscrape.com/
+Mode:            Books preset (books.toscrape.com)
+Extraction Rule: article.product_pod (h3 a[title], p.price_color, p.star-rating, p.instock.availability)
+Pages Fetched:   1
+Rows Displayed:  20 (total fetched: 20)
+[!] No robots.txt found (HTTP 404); proceeding politely.
++----------------------------------------------+--------+--------+--------------+----------------------------------------------+
+| Title                                        | Price  | Rating | Availability | URL                                          |
++----------------------------------------------+--------+--------+--------------+----------------------------------------------+
+| A Light in the Attic                         | £51.77 | 3      | In stock     | https://books.toscrape.com/catalogue/a-li... |
+| Tipping the Velvet                           | £53.74 | 1      | In stock     | https://books.toscrape.com/catalogue/tipp... |
+| Soumission                                   | £50.10 | 1      | In stock     | https://books.toscrape.com/catalogue/soum... |
+| Sharp Objects                                | £47.82 | 4      | In stock     | https://books.toscrape.com/catalogue/shar... |
+| Sapiens: A Brief History of Humankind        | £54.23 | 5      | In stock     | https://books.toscrape.com/catalogue/sapi... |
+| The Requiem Red                              | £22.65 | 1      | In stock     | https://books.toscrape.com/catalogue/the-... |
+| The Dirty Little Secrets of Getting Your ... | £33.34 | 4      | In stock     | https://books.toscrape.com/catalogue/the-... |
+| The Coming Woman: A Novel Based on the Li... | £17.93 | 3      | In stock     | https://books.toscrape.com/catalogue/the-... |
+| The Boys in the Boat: Nine Americans and ... | £22.60 | 4      | In stock     | https://books.toscrape.com/catalogue/the-... |
+| The Black Maria                              | £52.15 | 1      | In stock     | https://books.toscrape.com/catalogue/the-... |
+| Starving Hearts (Triangular Trade Trilogy... | £13.99 | 2      | In stock     | https://books.toscrape.com/catalogue/star... |
+| Shakespeare's Sonnets                        | £20.66 | 4      | In stock     | https://books.toscrape.com/catalogue/shak... |
+| Set Me Free                                  | £17.46 | 5      | In stock     | https://books.toscrape.com/catalogue/set-... |
+| Scott Pilgrim's Precious Little Life (Sco... | £52.29 | 5      | In stock     | https://books.toscrape.com/catalogue/scot... |
+| Rip it Up and Start Again                    | £35.02 | 5      | In stock     | https://books.toscrape.com/catalogue/rip-... |
+| Our Band Could Be Your Life: Scenes from ... | £57.25 | 3      | In stock     | https://books.toscrape.com/catalogue/our-... |
+| Olio                                         | £23.88 | 1      | In stock     | https://books.toscrape.com/catalogue/olio... |
+| Mesaerion: The Best Science Fiction Stori... | £37.59 | 1      | In stock     | https://books.toscrape.com/catalogue/mesa... |
+| Libertarianism for Beginners                 | £51.33 | 2      | In stock     | https://books.toscrape.com/catalogue/libe... |
+| It's Only the Himalayas                      | £45.17 | 2      | In stock     | https://books.toscrape.com/catalogue/its-... |
++----------------------------------------------+--------+--------+--------------+----------------------------------------------+
+
+--- SCRAPER MENU (active dataset: 20 row(s)) ---
+  1. Scrape Books preset (https://books.toscrape.com/)
+  2. Scrape Quotes preset (https://quotes.toscrape.com/)
+  3. Scrape custom public URL (title / headings / paragraphs / links / overview)
+  4. Scrape custom public URL with CSS selector
+  5. View current results table
+  6. Search current results by keyword
+  7. Sort current results by column
+  8. Export current results to CSV
+  9. Export current results to JSON
+ 10. View scraping session history (1)
+ 11. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-11): Columns:
+  1. Title
+  2. Price
+  3. Rating
+  4. Availability
+  5. URL
+Sort by column (1-5): Direction (a=ascending, d=descending) [default: a]: [OK] Sorted by 'Price' (ASC).
++----------------------------------------------+--------+--------+--------------+----------------------------------------------+
+| Title                                        | Price  | Rating | Availability | URL                                          |
++----------------------------------------------+--------+--------+--------------+----------------------------------------------+
+| Starving Hearts (Triangular Trade Trilogy... | £13.99 | 2      | In stock     | https://books.toscrape.com/catalogue/star... |
+| Set Me Free                                  | £17.46 | 5      | In stock     | https://books.toscrape.com/catalogue/set-... |
+| The Coming Woman: A Novel Based on the Li... | £17.93 | 3      | In stock     | https://books.toscrape.com/catalogue/the-... |
+| Shakespeare's Sonnets                        | £20.66 | 4      | In stock     | https://books.toscrape.com/catalogue/shak... |
+| The Boys in the Boat: Nine Americans and ... | £22.60 | 4      | In stock     | https://books.toscrape.com/catalogue/the-... |
+| The Requiem Red                              | £22.65 | 1      | In stock     | https://books.toscrape.com/catalogue/the-... |
+| Olio                                         | £23.88 | 1      | In stock     | https://books.toscrape.com/catalogue/olio... |
+| The Dirty Little Secrets of Getting Your ... | £33.34 | 4      | In stock     | https://books.toscrape.com/catalogue/the-... |
+| Rip it Up and Start Again                    | £35.02 | 5      | In stock     | https://books.toscrape.com/catalogue/rip-... |
+| Mesaerion: The Best Science Fiction Stori... | £37.59 | 1      | In stock     | https://books.toscrape.com/catalogue/mesa... |
+| It's Only the Himalayas                      | £45.17 | 2      | In stock     | https://books.toscrape.com/catalogue/its-... |
+| Sharp Objects                                | £47.82 | 4      | In stock     | https://books.toscrape.com/catalogue/shar... |
+| Soumission                                   | £50.10 | 1      | In stock     | https://books.toscrape.com/catalogue/soum... |
+| Libertarianism for Beginners                 | £51.33 | 2      | In stock     | https://books.toscrape.com/catalogue/libe... |
+| A Light in the Attic                         | £51.77 | 3      | In stock     | https://books.toscrape.com/catalogue/a-li... |
+| The Black Maria                              | £52.15 | 1      | In stock     | https://books.toscrape.com/catalogue/the-... |
+| Scott Pilgrim's Precious Little Life (Sco... | £52.29 | 5      | In stock     | https://books.toscrape.com/catalogue/scot... |
+| Tipping the Velvet                           | £53.74 | 1      | In stock     | https://books.toscrape.com/catalogue/tipp... |
+| Sapiens: A Brief History of Humankind        | £54.23 | 5      | In stock     | https://books.toscrape.com/catalogue/sapi... |
+| Our Band Could Be Your Life: Scenes from ... | £57.25 | 3      | In stock     | https://books.toscrape.com/catalogue/our-... |
++----------------------------------------------+--------+--------+--------------+----------------------------------------------+
+
+--- SCRAPER MENU (active dataset: 20 row(s)) ---
+  1. Scrape Books preset (https://books.toscrape.com/)
+  2. Scrape Quotes preset (https://quotes.toscrape.com/)
+  3. Scrape custom public URL (title / headings / paragraphs / links / overview)
+  4. Scrape custom public URL with CSS selector
+  5. View current results table
+  6. Search current results by keyword
+  7. Sort current results by column
+  8. Export current results to CSV
+  9. Export current results to JSON
+ 10. View scraping session history (1)
+ 11. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-11): CSV filename (saved in output dir, default 'scrape-results.csv'): [ERROR] Invalid export filename '../evil.csv'. Provide a plain filename without directory paths.
+
+--- SCRAPER MENU (active dataset: 20 row(s)) ---
+  1. Scrape Books preset (https://books.toscrape.com/)
+  2. Scrape Quotes preset (https://quotes.toscrape.com/)
+  3. Scrape custom public URL (title / headings / paragraphs / links / overview)
+  4. Scrape custom public URL with CSS selector
+  5. View current results table
+  6. Search current results by keyword
+  7. Sort current results by column
+  8. Export current results to CSV
+  9. Export current results to JSON
+ 10. View scraping session history (1)
+ 11. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-11): CSV filename (saved in output dir, default 'scrape-results.csv'): [OK] Exported 20 row(s) to CSV: e:\Cognifyz\evidence\level-3\scraper-exports\books-page1.csv
+
+--- SCRAPER MENU (active dataset: 20 row(s)) ---
+  1. Scrape Books preset (https://books.toscrape.com/)
+  2. Scrape Quotes preset (https://quotes.toscrape.com/)
+  3. Scrape custom public URL (title / headings / paragraphs / links / overview)
+  4. Scrape custom public URL with CSS selector
+  5. View current results table
+  6. Search current results by keyword
+  7. Sort current results by column
+  8. Export current results to CSV
+  9. Export current results to JSON
+ 10. View scraping session history (1)
+ 11. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-11): JSON filename (saved in output dir, default 'scrape-results.json'): [OK] Exported 20 row(s) to JSON: e:\Cognifyz\evidence\level-3\scraper-exports\books-page1.json
+
+--- SCRAPER MENU (active dataset: 20 row(s)) ---
+  1. Scrape Books preset (https://books.toscrape.com/)
+  2. Scrape Quotes preset (https://quotes.toscrape.com/)
+  3. Scrape custom public URL (title / headings / paragraphs / links / overview)
+  4. Scrape custom public URL with CSS selector
+  5. View current results table
+  6. Search current results by keyword
+  7. Sort current results by column
+  8. Export current results to CSV
+  9. Export current results to JSON
+ 10. View scraping session history (1)
+ 11. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-11): Pages to fetch from quotes.toscrape.com (1-10): Fetching 2 page(s) politely from https://quotes.toscrape.com/ ...
+
+--- SCRAPE RESULTS ---
+Source URL:      https://quotes.toscrape.com/
+Mode:            Quotes preset (quotes.toscrape.com)
+Extraction Rule: div.quote (span.text, small.author, div.tags a.tag)
+Pages Fetched:   2
+Rows Displayed:  20 (total fetched: 20)
+[!] No robots.txt found (HTTP 404); proceeding politely.
++----------------------------------------------+---------------------+----------------------------------------------+
+| Quote                                        | Author              | Tags                                         |
++----------------------------------------------+---------------------+----------------------------------------------+
+| “The world as we have created it is a pro... | Albert Einstein     | change, deep-thoughts, thinking, world       |
+| “It is our choices, Harry, that show what... | J.K. Rowling        | abilities, choices                           |
+| “There are only two ways to live your lif... | Albert Einstein     | inspirational, life, live, miracle, miracles |
+| “The person, be it gentleman or lady, who... | Jane Austen         | aliteracy, books, classic, humor             |
+| “Imperfection is beauty, madness is geniu... | Marilyn Monroe      | be-yourself, inspirational                   |
+| “Try not to become a man of success. Rath... | Albert Einstein     | adulthood, success, value                    |
+| “It is better to be hated for what you ar... | André Gide          | life, love                                   |
+| “I have not failed. I've just found 10,00... | Thomas A. Edison    | edison, failure, inspirational, paraphrased  |
+| “A woman is like a tea bag; you never kno... | Eleanor Roosevelt   | misattributed-eleanor-roosevelt              |
+| “A day without sunshine is like, you know... | Steve Martin        | humor, obvious, simile                       |
+| “This life is what you make it. No matter... | Marilyn Monroe      | friends, heartbreak, inspirational, life,... |
+| “It takes a great deal of bravery to stan... | J.K. Rowling        | courage, friends                             |
+| “If you can't explain it to a six year ol... | Albert Einstein     | simplicity, understand                       |
+| “You may not be her first, her last, or h... | Bob Marley          | love                                         |
+| “I like nonsense, it wakes up the brain c... | Dr. Seuss           | fantasy                                      |
+| “I may not have gone where I intended to ... | Douglas Adams       | life, navigation                             |
+| “The opposite of love is not hate, it's i... | Elie Wiesel         | activism, apathy, hate, indifference, ins... |
+| “It is not a lack of love, but a lack of ... | Friedrich Nietzsche | friendship, lack-of-friendship, lack-of-l... |
+| “Good friends, good books, and a sleepy c... | Mark Twain          | books, contentment, friends, friendship, ... |
+| “Life is what happens to us while we are ... | Allen Saunders      | fate, life, misattributed-john-lennon, pl... |
++----------------------------------------------+---------------------+----------------------------------------------+
+
+--- SCRAPER MENU (active dataset: 20 row(s)) ---
+  1. Scrape Books preset (https://books.toscrape.com/)
+  2. Scrape Quotes preset (https://quotes.toscrape.com/)
+  3. Scrape custom public URL (title / headings / paragraphs / links / overview)
+  4. Scrape custom public URL with CSS selector
+  5. View current results table
+  6. Search current results by keyword
+  7. Sort current results by column
+  8. Export current results to CSV
+  9. Export current results to JSON
+ 10. View scraping session history (2)
+ 11. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-11): CSV filename (saved in output dir, default 'scrape-results.csv'): [OK] Exported 20 row(s) to CSV: e:\Cognifyz\evidence\level-3\scraper-exports\quotes-pages1-2.csv
+
+--- SCRAPER MENU (active dataset: 20 row(s)) ---
+  1. Scrape Books preset (https://books.toscrape.com/)
+  2. Scrape Quotes preset (https://quotes.toscrape.com/)
+  3. Scrape custom public URL (title / headings / paragraphs / links / overview)
+  4. Scrape custom public URL with CSS selector
+  5. View current results table
+  6. Search current results by keyword
+  7. Sort current results by column
+  8. Export current results to CSV
+  9. Export current results to JSON
+ 10. View scraping session history (2)
+ 11. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-11): JSON filename (saved in output dir, default 'scrape-results.json'): [OK] Exported 20 row(s) to JSON: e:\Cognifyz\evidence\level-3\scraper-exports\quotes-pages1-2.json
+
+--- SCRAPER MENU (active dataset: 20 row(s)) ---
+  1. Scrape Books preset (https://books.toscrape.com/)
+  2. Scrape Quotes preset (https://quotes.toscrape.com/)
+  3. Scrape custom public URL (title / headings / paragraphs / links / overview)
+  4. Scrape custom public URL with CSS selector
+  5. View current results table
+  6. Search current results by keyword
+  7. Sort current results by column
+  8. Export current results to CSV
+  9. Export current results to JSON
+ 10. View scraping session history (2)
+ 11. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-11): Enter public http/https URL: [ERROR] URL must include http:// or https:// scheme: not-a-url
+
+--- SCRAPER MENU (active dataset: 20 row(s)) ---
+  1. Scrape Books preset (https://books.toscrape.com/)
+  2. Scrape Quotes preset (https://quotes.toscrape.com/)
+  3. Scrape custom public URL (title / headings / paragraphs / links / overview)
+  4. Scrape custom public URL with CSS selector
+  5. View current results table
+  6. Search current results by keyword
+  7. Sort current results by column
+  8. Export current results to CSV
+  9. Export current results to JSON
+ 10. View scraping session history (2)
+ 11. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-11): Enter public http/https URL: Confirm you have permission to scrape this public page? (y/n): Select extraction mode:
+  1. Overview (title, headings, paragraphs, links)
+  2. Page title
+  3. Headings (h1-h6)
+  4. Paragraphs (p)
+  5. Links (a[href])
+Mode (1-5) [default: 1]: [ERROR] Blocked non-public address '127.0.0.1' for host '127.0.0.1' (SSRF protection).
+
+--- SCRAPER MENU (active dataset: 20 row(s)) ---
+  1. Scrape Books preset (https://books.toscrape.com/)
+  2. Scrape Quotes preset (https://quotes.toscrape.com/)
+  3. Scrape custom public URL (title / headings / paragraphs / links / overview)
+  4. Scrape custom public URL with CSS selector
+  5. View current results table
+  6. Search current results by keyword
+  7. Sort current results by column
+  8. Export current results to CSV
+  9. Export current results to JSON
+ 10. View scraping session history (2)
+ 11. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-11): 
+--- SCRAPING SESSION HISTORY ---
+   1. [22:36:18] Books preset (books.toscrape.com) | https://books.toscrape.com/ | pages=1 | rows=20
+   2. [22:36:21] Quotes preset (quotes.toscrape.com) | https://quotes.toscrape.com/ | pages=2 | rows=20
+
+--- SCRAPER MENU (active dataset: 20 row(s)) ---
+  1. Scrape Books preset (https://books.toscrape.com/)
+  2. Scrape Quotes preset (https://quotes.toscrape.com/)
+  3. Scrape custom public URL (title / headings / paragraphs / links / overview)
+  4. Scrape custom public URL with CSS selector
+  5. View current results table
+  6. Search current results by keyword
+  7. Sort current results by column
+  8. Export current results to CSV
+  9. Export current results to JSON
+ 10. View scraping session history (2)
+ 11. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-11): [OK] Exiting Interactive Web Scraper. Goodbye!

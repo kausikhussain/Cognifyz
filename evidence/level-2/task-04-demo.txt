@@ -1,0 +1,71 @@
+============================================================
+               COGNIFYZ TEMPERATURE CONVERTER
+          Level 2 - Task 04 | BigDecimal Precision
+============================================================
+Precision policy: DECIMAL64 internal math, HALF_UP rounding to 2 decimal places.
+
+--- CONVERTER MENU ---
+  1. Convert Celsius (°C) to Fahrenheit (°F)
+  2. Convert Fahrenheit (°F) to Celsius (°C)
+  3. View session history (0 conversion(s))
+  4. Clear session history
+  5. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-5): [ERROR] Invalid choice. Please enter a number from 0 to 5.
+
+--- CONVERTER MENU ---
+  1. Convert Celsius (°C) to Fahrenheit (°F)
+  2. Convert Fahrenheit (°F) to Celsius (°C)
+  3. View session history (0 conversion(s))
+  4. Clear session history
+  5. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-5): Enter temperature in °C (min -273.15 °C): [ERROR] Temperature cannot be blank.
+Enter temperature in °C (min -273.15 °C): [ERROR] 'abc' is not a valid decimal number.
+Enter temperature in °C (min -273.15 °C): [ERROR] NaN and Infinity are not valid temperatures.
+Enter temperature in °C (min -273.15 °C): [ERROR] NaN and Infinity are not valid temperatures.
+Enter temperature in °C (min -273.15 °C): [ERROR] Temperature cannot be below absolute zero (-273.15 °C).
+Enter temperature in °C (min -273.15 °C): [OK] 0.00 °C = 32.00 °F
+Convert another Celsius to Fahrenheit value? (y/n): Enter temperature in °C (min -273.15 °C): [OK] 100.00 °C = 212.00 °F
+Convert another Celsius to Fahrenheit value? (y/n): Enter temperature in °C (min -273.15 °C): [OK] -40.00 °C = -40.00 °F
+Convert another Celsius to Fahrenheit value? (y/n): Enter temperature in °C (min -273.15 °C): [OK] 23.50 °C = 74.30 °F
+Convert another Celsius to Fahrenheit value? (y/n): 
+--- CONVERTER MENU ---
+  1. Convert Celsius (°C) to Fahrenheit (°F)
+  2. Convert Fahrenheit (°F) to Celsius (°C)
+  3. View session history (4 conversion(s))
+  4. Clear session history
+  5. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-5): Enter temperature in °F (min -459.67 °F): [ERROR] Temperature cannot be below absolute zero (-459.67 °F).
+Enter temperature in °F (min -459.67 °F): [OK] 32.00 °F = 0.00 °C
+Convert another Fahrenheit to Celsius value? (y/n): Enter temperature in °F (min -459.67 °F): [OK] 212.00 °F = 100.00 °C
+Convert another Fahrenheit to Celsius value? (y/n): Enter temperature in °F (min -459.67 °F): [OK] 100.00 °F = 37.78 °C
+Convert another Fahrenheit to Celsius value? (y/n): Enter temperature in °F (min -459.67 °F): [OK] -459.67 °F = -273.15 °C
+Convert another Fahrenheit to Celsius value? (y/n): 
+--- CONVERTER MENU ---
+  1. Convert Celsius (°C) to Fahrenheit (°F)
+  2. Convert Fahrenheit (°F) to Celsius (°C)
+  3. View session history (8 conversion(s))
+  4. Clear session history
+  5. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-5): 
+--- SESSION CONVERSION HISTORY ---
+   1. [22:36:14] 0.00 °C -> 32.00 °F
+   2. [22:36:14] 100.00 °C -> 212.00 °F
+   3. [22:36:14] -40.00 °C -> -40.00 °F
+   4. [22:36:14] 23.50 °C -> 74.30 °F
+   5. [22:36:14] 32.00 °F -> 0.00 °C
+   6. [22:36:14] 212.00 °F -> 100.00 °C
+   7. [22:36:14] 100.00 °F -> 37.78 °C
+   8. [22:36:14] -459.67 °F -> -273.15 °C
+
+--- CONVERTER MENU ---
+  1. Convert Celsius (°C) to Fahrenheit (°F)
+  2. Convert Fahrenheit (°F) to Celsius (°C)
+  3. View session history (8 conversion(s))
+  4. Clear session history
+  5. Toggle ANSI Colors (currently: OFF)
+  0. Exit
+Select an option (0-5): [OK] Exiting Temperature Converter. Goodbye!
