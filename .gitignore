@@ -1,0 +1,37 @@
+# Compiled output & Maven build directories
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE & editor files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+
+# Runtime data & scraper outputs (keep .gitkeep)
+modules/task-05-persistent-manager/data/*
+!modules/task-05-persistent-manager/data/.gitkeep
+modules/task-06-web-scraper/output/*
+!modules/task-06-web-scraper/output/.gitkeep
+
+# Local environment & secrets
+.env
+*.local
+*.pem
+*.key
